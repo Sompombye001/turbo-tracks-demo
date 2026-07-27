@@ -12,6 +12,7 @@ import {
 } from "react-icons/fa";
 import Image from "next/image";
 import { motion } from "framer-motion";
+import { JSX } from "react";
 
 function Instagram(props: JSX.IntrinsicElements["svg"]) {
   return (
